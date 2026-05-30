@@ -31,7 +31,7 @@ python3 -m http.server 8000
 | Файл                          | Назначение                                                        |
 |-------------------------------|-------------------------------------------------------------------|
 | `.nojekyll`                   | раздача файлов как есть, без сборки Jekyll                         |
-| `.github/workflows/deploy.yml`| авто-деплой через GitHub Actions при пуше в `main` (build_type: workflow) |
+| `.github/workflows/deploy.yml`| опц. авто-деплой через GitHub Actions (нужен токен со scope `workflow`; держится локально) |
 | `deploy.sh`                   | ручной деплой: коммит + push в `main`, токен берётся из `.env`     |
 | `.gitignore`                  | исключает `.env` и `.factory/` — секреты не попадают в репозиторий |
 
