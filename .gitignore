@@ -1,0 +1,11 @@
+# Секреты — НИКОГДА не коммитим
+.env
+.env.*
+
+# Служебное
+.factory/
+.DS_Store
+*.log
+
+# GitHub Actions workflow требует токен со scope=workflow — держим локально как референс
+.github/
